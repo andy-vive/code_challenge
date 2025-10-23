@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
-import { validate, ValidationError as ClassValidationError } from 'class-validator';
 import { plainToClass } from 'class-transformer';
+import { validate, ValidationError as ClassValidationError } from 'class-validator';
 import { ValidationError } from './errorHandler';
 
 type ValidationTarget = 'body' | 'query' | 'params';

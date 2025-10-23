@@ -1,5 +1,5 @@
-import { IsString, IsOptional, MinLength, MaxLength } from 'class-validator';
 import { Transform } from 'class-transformer';
+import { IsString, IsOptional, MinLength, MaxLength } from 'class-validator';
 
 export class UpdateResourceDto {
   @IsOptional()

@@ -1,8 +1,8 @@
-import request from 'supertest';
 import { Application } from 'express';
-import { testDataSource } from '../setup';
-import { Resource } from '../../src/entities/Resource';
+import request from 'supertest';
 import { App } from '../../src/app';
+import { Resource } from '../../src/entities/Resource';
+import { testDataSource } from '../setup';
 
 describe('Resource API Integration Tests', () => {
   let server: Application;

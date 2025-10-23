@@ -1,5 +1,5 @@
-import { IsString, IsOptional, Min } from 'class-validator';
 import { Transform, Type } from 'class-transformer';
+import { IsString, IsOptional, Min } from 'class-validator';
 
 export class QueryResourceDto {
   @IsOptional()

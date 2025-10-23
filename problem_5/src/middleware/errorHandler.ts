@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
-import { logger } from '../config/logging';
 import { config } from '../config';
+import { logger } from '../config/logging';
 import { ApiResponse } from '../types';
 
 export interface AppError extends Error {

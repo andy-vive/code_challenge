@@ -1,10 +1,10 @@
+import { plainToInstance } from 'class-transformer';
 import { Repository, SelectQueryBuilder, DataSource } from 'typeorm';
-import { Resource } from '../entities/Resource';
 import { AppDataSource } from '../config/database';
 import { logger } from '../config/logging';
-import { NotFoundError } from '../middleware';
 import { CreateResourceDto, UpdateResourceDto, QueryResourceDto, ResourceResponse, PaginatedResourceResponse } from '../dto';
-import { plainToInstance } from 'class-transformer';
+import { Resource } from '../entities/Resource';
+import { NotFoundError } from '../middleware';
 
 export class ResourceService {
   private resourceRepository: Repository<Resource>;

@@ -1,6 +1,6 @@
 import 'reflect-metadata';
-import { createDataSource } from '../src/config/database';
 import { DataSource } from 'typeorm';
+import { createDataSource } from '../src/config/database';
 
 let testDataSource: DataSource;
 

@@ -1,13 +1,13 @@
 import 'reflect-metadata';
-import express, { Application, Request, Response, NextFunction } from 'express';
 import cors from 'cors';
-import { initializeDatabase } from './config/database';
-import { ResourceService } from './services/resource.service';
-import { logger, config } from './config';
-import { ApiResponse } from './types';
-import createResourceRoutes from './routes/resource.route';
+import express, { Application, Request, Response, NextFunction } from 'express';
 import { DataSource } from 'typeorm';
+import { logger, config } from './config';
+import { initializeDatabase } from './config/database';
 import { errorHandler, notFoundHandler } from './middleware';
+import createResourceRoutes from './routes/resource.route';
+import { ResourceService } from './services/resource.service';
+import { ApiResponse } from './types';
 
 export class App {
   public app: Application;

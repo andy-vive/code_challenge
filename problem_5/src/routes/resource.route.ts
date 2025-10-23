@@ -1,10 +1,9 @@
 import { Router, Request, Response } from 'express';
+import { logger } from '../config/logging';
+import { CreateResourceDto, UpdateResourceDto, QueryResourceDto, ResourceResponse, PaginatedResourceResponse } from '../dto';
+import { asyncHandler, validateDto, validateIdParam, validateUpdateNotEmpty } from '../middleware';
 import { ResourceService } from '../services/resource.service';
 import { ApiResponse } from '../types';
-import { logger } from '../config/logging';
-import { asyncHandler, validateDto, validateIdParam, validateUpdateNotEmpty } from '../middleware';
-import { CreateResourceDto, UpdateResourceDto, QueryResourceDto } from '../dto';
-import { ResourceResponse, PaginatedResourceResponse } from '../dto';
 
 const createResourceRoutes = (resourceService: ResourceService): Router => {
   const router = Router();

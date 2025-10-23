@@ -1,0 +1,17 @@
+{
+  "name": "sum-to-n",
+  "version": "1.0.0",
+  "description": "Three unique implementations of sum-to-n function",
+  "main": "index.ts",
+  "scripts": {
+    "start": "ts-node index.ts"
+  },
+  "dependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "license": "MIT"
+}

@@ -26,6 +26,15 @@ function sum_to_n_c(n: number): number {
     return sum;
 }
 
+// Implementation D: Recursive
+// Time Complexity: O(n) - recursive calls
+function sum_to_n_d(n: number): number {
+       if (n <= 1) {
+        return n;
+    }
+    return n + sum_to_n_d(n - 1);
+}
+
 function main() {
     const args = process.argv.slice(2);
     
@@ -46,6 +55,7 @@ function main() {
     console.log(`sum_to_n_a (math-formula): ${sum_to_n_a(n)}`);
     console.log(`sum_to_n_b (iterative): ${sum_to_n_b(n)}`);
     console.log(`sum_to_n_c (while-loop): ${sum_to_n_c(n)}`);
+    console.log(`sum_to_n_d (recursive): ${sum_to_n_d(n)}`);
 }
 
 main();
